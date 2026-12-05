@@ -2061,16 +2061,24 @@ function isBackgroundOrNestedCall(exec) {
  * `agent.workingDirectory` is not a DSH property, so the previous read always produced ''.
  * The service is optional: without it we simply fall back, never fail the tool call.
  */
+function extractWorkspaceBasename(dirPath) {
+  const s = String(dirPath || '').trim();
+  if (!s) return '';
+  return /^[a-zA-Z]:/.test(s) || (s.includes('\\') && !s.includes('/'))
+    ? path.win32.basename(s)
+    : path.basename(s);
+}
+
 async function resolveWorkspaceName(service, agent, signal) {
   try {
     if (service && typeof service.ensure === 'function') {
       const dir = await service.ensure(agent, signal);
-      if (dir) return path.basename(String(dir));
+      if (dir) return extractWorkspaceBasename(dir);
     }
   } catch {
     /* fall through to the legacy field */
   }
-  return agent?.workingDirectory ? path.basename(String(agent.workingDirectory)) : '';
+  return agent?.workingDirectory ? extractWorkspaceBasename(agent.workingDirectory) : '';
 }
 
 export function apply(ctx, rawConfig = {}) {

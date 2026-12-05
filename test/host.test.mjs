@@ -184,9 +184,14 @@ test('isBackgroundOrNestedCall: detects nested dispatch and subagent sessions', 
 
 test('resolveWorkspaceName: uses the DSH workingDirectory service', async () => {
   const service = {
-    ensure: async (agent) => (agent && agent.id === 'ok' ? 'C:\\projects\\demo-app' : ''),
+    ensure: async (agent) => {
+      if (agent && agent.id === 'ok') return 'C:\\projects\\demo-app';
+      if (agent && agent.id === 'posix') return '/home/dev/demo-app';
+      return '';
+    },
   };
   assert.equal(await H.resolveWorkspaceName(service, { id: 'ok' }, undefined), 'demo-app');
+  assert.equal(await H.resolveWorkspaceName(service, { id: 'posix' }, undefined), 'demo-app');
   assert.equal(await H.resolveWorkspaceName(service, { id: 'nope' }, undefined), '');
   assert.equal(await H.resolveWorkspaceName(null, { id: 'x' }, undefined), '');
 });
