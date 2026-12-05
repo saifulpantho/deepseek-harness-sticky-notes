@@ -1,0 +1,74 @@
+{
+  "name": "sticky-notes",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "Sticky Notes & Project Tasks for DeepSeek Harness (DSH): a right-docked Markdown notes and task panel with a unified Master CSV, five priority tiers, project accordions, a /note command, an AI draft approval gate, and a bidirectional chat bridge.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "sticky-notes",
+    "markdown-notes",
+    "notes",
+    "tasks",
+    "todo",
+    "task-manager",
+    "ai-agents",
+    "local-first",
+    "csv",
+    "plugin"
+  ],
+  "author": {
+    "name": "Saiful Pantho",
+    "url": "https://github.com/Saifulpantho"
+  },
+  "license": "GPL-2.0-only",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saifulpantho/dsh-sticky-notes.git"
+  },
+  "homepage": "https://github.com/Saifulpantho/dsh-sticky-notes#readme",
+  "bugs": {
+    "url": "https://github.com/Saifulpantho/dsh-sticky-notes/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/host.test.mjs test/client.test.mjs"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

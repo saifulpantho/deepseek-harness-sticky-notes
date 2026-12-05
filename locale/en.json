@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sticky Notes",
+    "description": "Right-docked Markdown sticky notes & project tasks backed by one unified Master CSV (~/.dsh/sticky-notes/sticky-notes.csv) for cloud sync, with 5-tier canary-yellow-star priority, project CSV export, /note command, strict AI draft approval, and Chat Bridge."
+  }
+}

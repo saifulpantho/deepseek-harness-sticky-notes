@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "便签与任务",
+    "description": "停靠在右侧栏的 Markdown 便签与项目任务面板，采用单一主 CSV 文件（~/.dsh/sticky-notes/sticky-notes.csv）以便云盘同步；支持五级淡黄星标优先级、分项目 CSV 导出、/note 快捷指令、严格 AI 草稿审批与对话双向桥接。"
+  }
+}
