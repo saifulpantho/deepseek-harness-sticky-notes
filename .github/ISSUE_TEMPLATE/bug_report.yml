@@ -1,0 +1,114 @@
+name: Bug report
+description: Something is not working as expected
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug report. A little detail goes a long way — please fill in as much as
+        you can.
+
+        **Do not paste your `sticky-notes.csv` or any personal note content.** Describe the shape of
+        your data instead. Security problems belong in `SECURITY.md` in the repository root, not in a
+        public issue.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues and did not find a duplicate
+          required: true
+        - label: This is not a security vulnerability
+          required: true
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DeepSeek Harness version
+      description: Shown in the DSH about dialog, or run `dsh --version`.
+      placeholder: 0.2.2-rc.5
+    validations:
+      required: true
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: sticky-notes version
+      description: The `version` field in `package.json` of your checkout.
+      placeholder: 0.3.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part is affected?
+      options:
+        - Panel / board UI
+        - Storage, backups, or cloud sync
+        - AI tools and the approval gate
+        - Chat bridge (insert, save from chat)
+        - /note command
+        - Keyboard shortcuts
+        - CSV export
+        - Installation or update
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the actual behaviour, including any error message or toast text.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Sticky Notes panel
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: data-shape
+    attributes:
+      label: Shape of your data (optional)
+      description: Approximate item count, whether the CSV sits in a cloud-synced folder, and whether the file was hand-edited. Never include the contents.
+      placeholder: ~250 items, OneDrive folder, not hand-edited
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots (optional)
+      description: Redact anything personal first.
+    validations:
+      required: false

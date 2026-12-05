@@ -30,11 +30,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Saifulpantho/dsh-sticky-notes.git"
+    "url": "git+https://github.com/Saifulpantho/deepseek-harness-sticky-notes.git"
   },
-  "homepage": "https://github.com/Saifulpantho/dsh-sticky-notes#readme",
+  "homepage": "https://github.com/Saifulpantho/deepseek-harness-sticky-notes#readme",
   "bugs": {
-    "url": "https://github.com/Saifulpantho/dsh-sticky-notes/issues"
+    "url": "https://github.com/Saifulpantho/deepseek-harness-sticky-notes/issues"
   },
   "exports": {
     ".": "./index.js",

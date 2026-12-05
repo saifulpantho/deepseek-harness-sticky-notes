@@ -129,6 +129,6 @@ A correctness and data-integrity release. Roughly two dozen defects were found i
 - One-time migration from the v0.2 `.md` folder layout and the legacy `localStorage` store.
 - English and Simplified Chinese localisation.
 
-[Unreleased]: https://github.com/Saifulpantho/dsh-sticky-notes/commits/main
-[0.3.1]: https://github.com/Saifulpantho/dsh-sticky-notes/releases/tag/v0.3.1
-[0.3.0]: https://github.com/Saifulpantho/dsh-sticky-notes/releases/tag/v0.3.0
+[Unreleased]: https://github.com/Saifulpantho/deepseek-harness-sticky-notes/commits/main
+[0.3.1]: https://github.com/Saifulpantho/deepseek-harness-sticky-notes/releases/tag/v0.3.1
+[0.3.0]: https://github.com/Saifulpantho/deepseek-harness-sticky-notes/releases/tag/v0.3.0

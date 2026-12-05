@@ -1,0 +1,70 @@
+name: Feature request
+description: Suggest an idea or an improvement
+title: '[Feature]: '
+labels: ['enhancement']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape the plugin. Please describe the **problem** first — the best
+        solutions often differ from the first idea.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues and did not find a duplicate
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: What are you doing when this gets in your way?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you have considered
+      description: Including any workaround you are using today.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part does this touch?
+      options:
+        - Panel / board UI
+        - Storage, backups, or cloud sync
+        - AI tools and the approval gate
+        - Chat bridge (insert, save from chat)
+        - /note command
+        - Keyboard shortcuts
+        - CSV export
+        - Installation or update
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Compatibility
+      description: The plugin deliberately has no runtime dependencies and stores everything in one CSV.
+      options:
+        - label: This can be built without adding a runtime dependency
+          required: false
+        - label: This can be built without changing the Master CSV format
+          required: false

@@ -114,7 +114,7 @@ directory**, so you clone the repository and point DSH at the folder.
 ### 1. Get the code
 
 ```sh
-git clone https://github.com/Saifulpantho/dsh-sticky-notes.git
+git clone https://github.com/Saifulpantho/deepseek-harness-sticky-notes.git
 ```
 
 Or download and unzip the repository — the package root is the repository root, so no subfolder

@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Saifulpantho/deepseek-harness-sticky-notes/security/advisories/new
+    about: Please report security problems privately, never as a public issue.
+
+  - name: DeepSeek Harness itself
+    url: https://github.com/deepseek-ai/deepseek-harness
+    about: Bugs in DSH, its plugin loader, or its web UI belong in the DSH repository.
+
+  - name: Question or usage help
+    url: https://github.com/Saifulpantho/deepseek-harness-sticky-notes/discussions
+    about: Ask usage questions in Discussions rather than opening an issue.

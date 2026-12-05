@@ -19,8 +19,8 @@ the approach before you spend time on it.
 There is **no build step and no runtime dependency**. You need Node.js 20 or newer, and nothing else.
 
 ```sh
-git clone https://github.com/Saifulpantho/dsh-sticky-notes.git
-cd dsh-sticky-notes
+git clone https://github.com/Saifulpantho/deepseek-harness-sticky-notes.git
+cd deepseek-harness-sticky-notes
 npm test
 ```
 

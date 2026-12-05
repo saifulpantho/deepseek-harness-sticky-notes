@@ -1,0 +1,33 @@
+# --- Local note data -------------------------------------------------------
+# Never commit your own board. The plugin's data folder is outside the repo by
+# default, but a configured csvFilePath (or a test run) can land here.
+sticky-notes.csv
+.state/
+.backups/
+*.tmp
+.*.tmp-*
+
+# --- Node ------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+*.tsbuildinfo
+
+# --- Environment and secrets ----------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Editors and OS --------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
